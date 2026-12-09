@@ -395,6 +395,26 @@ main {
   white-space: nowrap;
 }
 
+/* ── Publications and software (same rows as education) ─ */
+.entry-sub {
+  margin: 0.4rem 0 0;
+  max-width: 72ch;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.entry-sub strong { color: var(--text); font-weight: 600; }
+.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.25rem;
+  margin: 0.45rem 0 0;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+.entry-links a { border-bottom: 1px solid transparent; }
+.entry-links a:hover { border-bottom-color: var(--accent); }
+
 /* ── Contact (3 + 2 centered) ─────────────────────────── */
 .links {
   list-style: none;
